@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ACDB – Association des Chirurgiens-Dentistes du Bénin</title>
+  <meta name="description" content="L'Association des Chirurgiens-Dentistes du Bénin (ACDB) – représentation professionnelle, formations, adhésion et actualités." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- FLAG STRIPE -->
+<div class="flag-stripe"></div>
+
+<!-- NAVBAR -->
+<nav id="navbar">
+  <a href="#" class="nav-logo" onclick="showPage('accueil')">
+    <div class="nav-logo-icon" style="background:none; width:48px; height:48px;">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="48" height="48">
+        <ellipse cx="100" cy="118" rx="96" ry="98" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+        <ellipse cx="100" cy="118" rx="90" ry="92" fill="white"/>
+        <path d="M 72,42 C 65,44 58,50 55,58 C 52,66 53,75 54,82 C 55,90 56,96 55,104 C 54,112 52,118 53,126 C 54,134 57,140 60,146 C 63,152 66,156 68,162 C 70,168 70,174 72,178 C 74,182 77,184 78,186 L 85,186 C 83,182 82,178 82,174 C 82,170 84,166 85,162 C 86,158 86,154 86,150 L 86,42 Z" fill="#008751"/>
+        <path d="M 86,42 L 86,98 L 130,98 L 130,78 C 130,68 128,58 124,52 C 120,46 114,42 108,42 Z" fill="#FCD116"/>
+        <path d="M 86,98 L 86,150 C 86,154 86,158 85,162 C 84,166 82,170 82,174 C 82,178 83,182 85,186 L 90,186 C 92,182 94,178 95,174 C 96,170 96,166 97,162 C 99,156 103,150 108,146 C 113,142 118,138 122,132 C 126,126 128,118 129,110 C 130,104 130,98 130,98 Z" fill="#E8112D"/>
+        <g transform="translate(100, 118)">
+          <path d="M 0,-38 C -8,-38 -14,-32 -16,-24 C -18,-16 -16,-8 -14,-2 C -12,4 -10,10 -10,16 C -10,22 -11,28 -11,32 C -11,36 -10,38 -8,38 C -6,38 -4,36 -3,32 C -2,28 -2,22 0,18 C 2,22 2,28 3,32 C 4,36 6,38 8,38 C 10,38 11,36 11,32 C 11,28 10,22 10,16 C 10,10 12,4 14,-2 C 16,-8 18,-16 16,-24 C 14,-32 8,-38 0,-38 Z" fill="white" stroke="#ccc" stroke-width="1"/>
+          <line x1="0" y1="-28" x2="0" y2="20" stroke="#008751" stroke-width="2.5" stroke-linecap="round"/>
+          <path d="M 0,-22 C -8,-18 -8,-10 0,-6 C 8,-2 8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 0,-22 C 8,-18 8,-10 0,-6 C -8,-2 -8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 0,-26 C -6,-30 -12,-28 -10,-24" fill="none" stroke="#008751" stroke-width="1.8" stroke-linecap="round"/>
+          <path d="M 0,-26 C 6,-30 12,-28 10,-24" fill="none" stroke="#008751" stroke-width="1.8" stroke-linecap="round"/>
+        </g>
+        <path id="topArcNav" d="M 14,118 A 86,86 0 0,1 186,118" fill="none"/>
+        <text font-family="Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#1a1a1a" letter-spacing="2.2">
+          <textPath href="#topArcNav" startOffset="4%">ASSOCIATION DES CHIRURGIENS DENTISTES DU BÉNIN</textPath>
+        </text>
+        <text x="100" y="206" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="3">A.C.D.B.</text>
+        <line x1="55" y1="210" x2="145" y2="210" stroke="#008751" stroke-width="1.5"/>
+        <circle cx="52" cy="210" r="2.5" fill="#E8112D"/>
+        <circle cx="148" cy="210" r="2.5" fill="#008751"/>
+      </svg>
+    </div>
+    <div class="nav-logo-text">
+      <span>ACDB</span>
+      <span>Chirurgiens-Dentistes du Bénin</span>
+    </div>
+  </a>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#" onclick="showPage('accueil')" class="active" id="nav-accueil">Accueil</a></li>
+    <li><a href="#" onclick="showPage('apropos')" id="nav-apropos">À propos</a></li>
+    <li><a href="#" onclick="showPage('adhesion')" id="nav-adhesion">Adhésion</a></li>
+    <li><a href="#" onclick="showPage('actualites')" id="nav-actualites">Actualités</a></li>
+    <li><a href="#" onclick="showPage('ressources')" id="nav-ressources">Ressources</a></li>
+    <li><a href="#" onclick="showPage('contact')" id="nav-contact">Contact</a></li>
+    <li><a href="#" onclick="showPage('adhesion')" class="btn-adherer">Devenir membre</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Menu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- ============================================================
+     PAGE : ACCUEIL
+     ============================================================ -->
+<div id="page-accueil" class="page active">
+
+  <!-- HERO -->
+  <section class="hero">
+    <!-- Decorative background logo -->
+    <svg class="hero-logo-bg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" aria-hidden="true">
+      <ellipse cx="100" cy="118" rx="96" ry="98" fill="none" stroke="white" stroke-width="3"/>
+      <ellipse cx="100" cy="118" rx="90" ry="92" fill="white"/>
+      <path d="M 72,42 C 65,44 58,50 55,58 C 52,66 53,75 54,82 C 55,90 56,96 55,104 C 54,112 52,118 53,126 C 54,134 57,140 60,146 C 63,152 66,156 68,162 C 70,168 70,174 72,178 C 74,182 77,184 78,186 L 85,186 C 83,182 82,178 82,174 C 82,170 84,166 85,162 C 86,158 86,154 86,150 L 86,42 Z" fill="#008751"/>
+      <path d="M 86,42 L 86,98 L 130,98 L 130,78 C 130,68 128,58 124,52 C 120,46 114,42 108,42 Z" fill="#FCD116"/>
+      <path d="M 86,98 L 86,150 C 86,154 86,158 85,162 C 84,166 82,170 82,174 C 82,178 83,182 85,186 L 90,186 C 92,182 94,178 95,174 C 96,170 96,166 97,162 C 99,156 103,150 108,146 C 113,142 118,138 122,132 C 126,126 128,118 129,110 C 130,104 130,98 130,98 Z" fill="#E8112D"/>
+      <g transform="translate(100, 118)">
+        <path d="M 0,-38 C -8,-38 -14,-32 -16,-24 C -18,-16 -16,-8 -14,-2 C -12,4 -10,10 -10,16 C -10,22 -11,28 -11,32 C -11,36 -10,38 -8,38 C -6,38 -4,36 -3,32 C -2,28 -2,22 0,18 C 2,22 2,28 3,32 C 4,36 6,38 8,38 C 10,38 11,36 11,32 C 11,28 10,22 10,16 C 10,10 12,4 14,-2 C 16,-8 18,-16 16,-24 C 14,-32 8,-38 0,-38 Z" fill="white" stroke="#aaa" stroke-width="1"/>
+        <line x1="0" y1="-28" x2="0" y2="20" stroke="#008751" stroke-width="2.5" stroke-linecap="round"/>
+        <path d="M 0,-22 C -8,-18 -8,-10 0,-6 C 8,-2 8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+        <path d="M 0,-22 C 8,-18 8,-10 0,-6 C -8,-2 -8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+      </g>
+      <text x="100" y="206" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="3">A.C.D.B.</text>
+    </svg>
+    <div class="hero-inner container">
+      <div class="hero-content">
+        <div class="hero-badge">🇧🇯 Fondée en 1985 · Cotonou, Bénin</div>
+        <h1>L'excellence dentaire<br/><span>au service du Bénin</span></h1>
+        <p>L'ACDB est la voix des chirurgiens-dentistes béninois. Nous défendons la profession, promouvons les bonnes pratiques et accompagnons nos membres tout au long de leur carrière.</p>
+        <div class="hero-actions">
+          <a href="#" class="btn-primary" onclick="showPage('adhesion')">✦ Rejoindre l'ACDB</a>
+          <a href="#" class="btn-secondary" onclick="showPage('apropos')">En savoir plus →</a>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="stat-card"><span class="number">200+</span><span class="label">Membres actifs</span></div>
+        <div class="stat-card"><span class="number">38</span><span class="label">Années d'existence</span></div>
+        <div class="stat-card"><span class="number">12</span><span class="label">Congrès organisés</span></div>
+        <div class="stat-card"><span class="number">6</span><span class="label">Départements couverts</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MISSIONS -->
+  <section style="background: var(--white); padding: 80px 5%;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Nos missions</div>
+        <h2>Pourquoi l'ACDB existe</h2>
+        <p>Depuis 1985, nous œuvrons pour une dentisterie béninoise forte, unie et reconnue.</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-icon">⚖️</div>
+          <h3>Défense professionnelle</h3>
+          <p>Représentation auprès des autorités sanitaires, défense des droits des praticiens, soutien juridique en cas de litiges.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">📚</div>
+          <h3>Formation continue</h3>
+          <p>Organisation de congrès, séminaires et ateliers pratiques pour maintenir le niveau d'excellence de nos membres.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🤝</div>
+          <h3>Solidarité confraternelle</h3>
+          <p>Un réseau actif de chirurgiens-dentistes, entraide en cas de difficultés, mentorat des jeunes praticiens.</p>
+        </div>
+        <div class="card">
+          <div class="card-icon">🌍</div>
+          <h3>Rayonnement régional</h3>
+          <p>Partenariats avec les associations dentaires africaines et internationales pour des échanges d'expériences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACTUALITES PREVIEW -->
+  <section style="background: var(--gray-light); padding: 80px 5%;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Dernières nouvelles</div>
+        <h2>Actualités & Événements</h2>
+        <p>Restez informés des actions, formations et congrès de l'ACDB.</p>
+      </div>
+      <div class="news-grid">
+        <div class="news-card">
+          <div class="news-img" style="background: linear-gradient(135deg, #008751, #00A862);">
+            <div class="news-category">Congrès</div>
+            🏥
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 15 Mars 2025</div>
+            <h3>12ème Congrès annuel de l'ACDB à Cotonou</h3>
+            <p>Le congrès annuel réunira les chirurgiens-dentistes du Bénin et de la sous-région autour des dernières innovations en implantologie.</p>
+            <a href="#" class="news-link" onclick="showPage('actualites')">Lire la suite →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-img" style="background: linear-gradient(135deg, #FCD116, #E0A800);">
+            <div class="news-category">Formation</div>
+            🎓
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 5 Février 2025</div>
+            <h3>Atelier de chirurgie buccale – CNHU Hubert Maga</h3>
+            <p>Séance pratique de chirurgie buccale avancée animée par le Dr Alabi Kokou, en partenariat avec le CNHU.</p>
+            <a href="#" class="news-link" onclick="showPage('actualites')">Lire la suite →</a>
+          </div>
+        </div>
+        <div class="news-card">
+          <div class="news-img" style="background: linear-gradient(135deg, #E8112D, #B50D24);">
+            <div class="news-category">Communiqué</div>
+            📢
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 20 Janvier 2025</div>
+            <h3>Nouvelles dispositions sur les tarifs des actes dentaires</h3>
+            <p>L'ACDB publie ses recommandations suite aux nouvelles directives du Ministère de la Santé concernant la grille tarifaire des soins dentaires.</p>
+            <a href="#" class="news-link" onclick="showPage('actualites')">Lire la suite →</a>
+          </div>
+        </div>
+      </div>
+      <div style="text-align:center; margin-top:36px;">
+        <a href="#" class="btn-primary" onclick="showPage('actualites')">Voir toutes les actualités</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="highlight-banner">
+    <h2>Rejoignez l'ACDB dès aujourd'hui</h2>
+    <p>Bénéficiez de l'ensemble des avantages offerts à nos membres : formations, réseau, soutien juridique et bien plus encore.</p>
+    <a href="#" class="btn-white" onclick="showPage('adhesion')">Adhérer en ligne →</a>
+  </div>
+
+  <!-- FOOTER inclus via include -->
+</div><!-- /page accueil -->
+
+
+<!-- ============================================================
+     PAGE : À PROPOS
+     ============================================================ -->
+<div id="page-apropos" class="page">
+
+  <!-- HERO SECTION -->
+  <section style="background: linear-gradient(135deg, var(--dark), var(--gray-dark)); padding: 80px 5%; color: white;">
+    <div class="container">
+      <div class="section-tag" style="background: rgba(255,255,255,0.15); color: rgba(255,255,255,0.9);">À propos</div>
+      <h1 style="font-family:'Playfair Display',serif; font-size: clamp(2rem,4vw,3rem); margin: 16px 0 20px; line-height:1.2;">Association des<br/><span style="color:var(--yellow);">Chirurgiens-Dentistes du Bénin</span></h1>
+      <p style="color:rgba(255,255,255,0.7); max-width:620px; font-size:1.05rem; line-height:1.7;">L'ACDB est la principale organisation professionnelle représentant les chirurgiens-dentistes de la République du Bénin, reconnue par les autorités sanitaires nationales.</p>
+    </div>
+  </section>
+
+  <!-- HISTOIRE -->
+  <section style="padding: 80px 5%;">
+    <div class="container">
+      <div style="display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center;">
+        <div>
+          <div class="section-tag">Notre histoire</div>
+          <h2 style="font-family:'Playfair Display',serif; font-size:2rem; font-weight:700; color:var(--dark); margin:16px 0 20px; line-height:1.25;">Depuis 1985, au service de la dentisterie béninoise</h2>
+          <p style="color:var(--text-muted); line-height:1.8; margin-bottom:16px;">L'Association des Chirurgiens-Dentistes du Bénin (ACDB) a été fondée en 1985 par un groupe de praticiens visionnaires désireux de structurer la profession dentaire dans le pays. Dès sa création, l'ACDB s'est positionnée comme l'interlocuteur privilégié des pouvoirs publics sur toutes les questions touchant à la santé bucco-dentaire.</p>
+          <p style="color:var(--text-muted); line-height:1.8; margin-bottom:16px;">Au fil des années, l'association a contribué à l'élaboration du cadre réglementaire de la profession, organisé de nombreuses campagnes de santé publique et développé des programmes de formation continue au bénéfice de ses membres.</p>
+          <p style="color:var(--text-muted); line-height:1.8;">Aujourd'hui, l'ACDB compte plus de 200 membres actifs répartis sur l'ensemble du territoire national, et entretient des partenariats avec des associations dentaires de toute l'Afrique de l'Ouest.</p>
+        </div>
+        <div style="display:grid; grid-template-columns:1fr 1fr; gap:16px;">
+          <div style="background:linear-gradient(135deg,var(--green),#006B40); border-radius:20px; padding:32px 20px; text-align:center; color:white;">
+            <div style="font-family:'Playfair Display',serif; font-size:2.5rem; font-weight:700;">1985</div>
+            <div style="font-size:0.82rem; opacity:0.8; margin-top:6px; text-transform:uppercase; letter-spacing:0.06em;">Année de fondation</div>
+          </div>
+          <div style="background:rgba(252,209,22,0.15); border:2px solid var(--yellow); border-radius:20px; padding:32px 20px; text-align:center;">
+            <div style="font-family:'Playfair Display',serif; font-size:2.5rem; font-weight:700; color:var(--dark);">200+</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:6px; text-transform:uppercase; letter-spacing:0.06em;">Membres</div>
+          </div>
+          <div style="background:rgba(232,17,45,0.08); border:2px solid rgba(232,17,45,0.2); border-radius:20px; padding:32px 20px; text-align:center;">
+            <div style="font-family:'Playfair Display',serif; font-size:2.5rem; font-weight:700; color:var(--red);">12</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:6px; text-transform:uppercase; letter-spacing:0.06em;">Congrès organisés</div>
+          </div>
+          <div style="background:var(--gray-light); border-radius:20px; padding:32px 20px; text-align:center;">
+            <div style="font-family:'Playfair Display',serif; font-size:2.5rem; font-weight:700; color:var(--dark);">6</div>
+            <div style="font-size:0.82rem; color:var(--text-muted); margin-top:6px; text-transform:uppercase; letter-spacing:0.06em;">Départements</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BUREAU -->
+  <section style="background:var(--gray-light); padding:80px 5%;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Direction</div>
+        <h2>Le Bureau Exécutif</h2>
+        <p>Élu pour un mandat de deux ans, le bureau assure la direction et la représentation de l'association.</p>
+      </div>
+      <div class="bureau-grid">
+        <div class="bureau-card">
+          <div class="bureau-avatar">DA</div>
+          <h3>Dr. Dossou Akossou</h3>
+          <div class="role">Président</div>
+        </div>
+        <div class="bureau-card">
+          <div class="bureau-avatar">KM</div>
+          <h3>Dr. Kougblénou Mireille</h3>
+          <div class="role">Vice-Présidente</div>
+        </div>
+        <div class="bureau-card">
+          <div class="bureau-avatar">AH</div>
+          <h3>Dr. Allou Honoré</h3>
+          <div class="role">Secrétaire Général</div>
+        </div>
+        <div class="bureau-card">
+          <div class="bureau-avatar">SP</div>
+          <h3>Dr. Sossa Pascaline</h3>
+          <div class="role">Trésorière</div>
+        </div>
+        <div class="bureau-card">
+          <div class="bureau-avatar">TJ</div>
+          <h3>Dr. Tokoudagba Jean</h3>
+          <div class="role">Commissaire aux comptes</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <div class="highlight-banner">
+    <h2>Rejoignez notre communauté</h2>
+    <p>Faites partie d'un réseau professionnel dynamique et engagé pour la santé bucco-dentaire au Bénin.</p>
+    <a href="#" class="btn-white" onclick="showPage('adhesion')">Adhérer maintenant →</a>
+  </div>
+</div><!-- /page apropos -->
+
+
+<!-- ============================================================
+     PAGE : ADHÉSION
+     ============================================================ -->
+<div id="page-adhesion" class="page">
+
+  <section style="background: linear-gradient(135deg, var(--dark), var(--gray-dark)); padding: 80px 5%; color: white;">
+    <div class="container">
+      <div class="section-tag" style="background: rgba(255,255,255,0.15); color: rgba(255,255,255,0.9);">Rejoindre l'ACDB</div>
+      <h1 style="font-family:'Playfair Display',serif; font-size: clamp(2rem,4vw,3rem); margin:16px 0 20px; line-height:1.2;">Devenez membre<br/><span style="color:var(--yellow);">de l'ACDB</span></h1>
+      <p style="color:rgba(255,255,255,0.7); max-width:560px; font-size:1.05rem; line-height:1.7;">Intégrez la principale organisation des chirurgiens-dentistes du Bénin et bénéficiez d'un accompagnement complet tout au long de votre carrière.</p>
+    </div>
+  </section>
+
+  <!-- AVANTAGES -->
+  <section style="padding:80px 5%;">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Pourquoi adhérer ?</div>
+        <h2>Les avantages de l'adhésion</h2>
+        <p>En rejoignant l'ACDB, vous accédez à une gamme complète de services et de soutiens.</p>
+      </div>
+      <div class="avantages-list">
+        <div class="avantage-item">
+          <div class="avantage-icon">⚖️</div>
+          <div>
+            <h4>Soutien juridique</h4>
+            <p>Accompagnement en cas de litige ou de démarches administratives complexes liées à l'exercice de la profession.</p>
+          </div>
+        </div>
+        <div class="avantage-item">
+          <div class="avantage-icon">🎓</div>
+          <div>
+            <h4>Formations & Congrès</h4>
+            <p>Accès prioritaire et tarif préférentiel aux formations continues, ateliers pratiques et congrès annuels.</p>
+          </div>
+        </div>
+        <div class="avantage-item">
+          <div class="avantage-icon">📖</div>
+          <div>
+            <h4>Bibliothèque de ressources</h4>
+            <p>Accès à une documentation complète : textes de loi, recommandations cliniques, bulletins scientifiques.</p>
+          </div>
+        </div>
+        <div class="avantage-item">
+          <div class="avantage-icon">🤝</div>
+          <div>
+            <h4>Réseau professionnel</h4>
+            <p>Connexion avec 200+ confrères à travers le Bénin et l'Afrique de l'Ouest pour des échanges enrichissants.</p>
+          </div>
+        </div>
+        <div class="avantage-item">
+          <div class="avantage-icon">🏛️</div>
+          <div>
+            <h4>Représentation collective</h4>
+            <p>L'ACDB vous représente auprès des autorités sanitaires, du gouvernement et des organisations internationales.</p>
+          </div>
+        </div>
+        <div class="avantage-item">
+          <div class="avantage-icon">💳</div>
+          <div>
+            <h4>Carte de membre officielle</h4>
+            <p>Carte d'adhérent électronique reconnue, attestant de votre appartenance à l'association nationale.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- CATEGORIES -->
+      <div style="margin-top:60px;">
+        <div class="section-header">
+          <div class="section-tag">Catégories</div>
+          <h2>Types de membres & cotisations</h2>
+        </div>
+        <div class="cards-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px,1fr));">
+          <div class="card" style="text-align:center; border-top:4px solid var(--green);">
+            <div style="font-size:2rem; margin-bottom:12px;">🎓</div>
+            <h3>Jeune Diplômé</h3>
+            <p style="margin:10px 0; font-size:1.4rem; font-weight:700; color:var(--green);">15 000 FCFA<span style="font-size:0.8rem; font-weight:400; color:var(--text-muted);">/an</span></p>
+            <p>Moins de 3 ans d'exercice après l'obtention du diplôme.</p>
+          </div>
+          <div class="card" style="text-align:center; border-top:4px solid var(--yellow);">
+            <div style="font-size:2rem; margin-bottom:12px;">👩‍⚕️</div>
+            <h3>Membre Titulaire</h3>
+            <p style="margin:10px 0; font-size:1.4rem; font-weight:700; color:var(--green);">30 000 FCFA<span style="font-size:0.8rem; font-weight:400; color:var(--text-muted);">/an</span></p>
+            <p>Chirurgien-dentiste en exercice depuis plus de 3 ans.</p>
+          </div>
+          <div class="card" style="text-align:center; border-top:4px solid var(--red);">
+            <div style="font-size:2rem; margin-bottom:12px;">🌍</div>
+            <h3>Membre Associé</h3>
+            <p style="margin:10px 0; font-size:1.4rem; font-weight:700; color:var(--green);">20 000 FCFA<span style="font-size:0.8rem; font-weight:400; color:var(--text-muted);">/an</span></p>
+            <p>Praticiens étrangers résidant au Bénin ou organisations partenaires.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FORMULAIRE -->
+  <div class="form-section" id="formulaire-adhesion">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-tag">Formulaire en ligne</div>
+        <h2>Demande d'adhésion</h2>
+        <p>Remplissez le formulaire ci-dessous. Votre demande sera traitée sous 5 jours ouvrables.</p>
+      </div>
+
+      <div class="form-container">
+        <form id="adhesionForm" novalidate>
+          <div class="form-grid">
+
+            <div class="form-section-title">👤 Informations personnelles</div>
+
+            <div class="form-group">
+              <label>Nom <span class="required">*</span></label>
+              <input type="text" name="nom" placeholder="Ex. : DOSSOU" required />
+            </div>
+            <div class="form-group">
+              <label>Prénom <span class="required">*</span></label>
+              <input type="text" name="prenom" placeholder="Ex. : Jean-Baptiste" required />
+            </div>
+            <div class="form-group">
+              <label>Date de naissance <span class="required">*</span></label>
+              <input type="date" name="naissance" required />
+            </div>
+            <div class="form-group">
+              <label>Genre</label>
+              <select name="genre">
+                <option value="">— Sélectionner —</option>
+                <option>Homme</option>
+                <option>Femme</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Téléphone <span class="required">*</span></label>
+              <input type="tel" name="telephone" placeholder="+229 …" required />
+            </div>
+            <div class="form-group">
+              <label>Email professionnel <span class="required">*</span></label>
+              <input type="email" name="email" placeholder="nom@cabinet.bj" required id="emailInput" />
+            </div>
+            <div class="form-group form-full">
+              <label>Adresse complète <span class="required">*</span></label>
+              <input type="text" name="adresse" placeholder="Rue, quartier, ville, Bénin" required />
+            </div>
+
+            <div class="form-section-title">🏥 Informations professionnelles</div>
+
+            <div class="form-group">
+              <label>Numéro de licence / d'ordre <span class="required">*</span></label>
+              <input type="text" name="licence" placeholder="Ex. : BEN-CD-0234" required />
+            </div>
+            <div class="form-group">
+              <label>Spécialité <span class="required">*</span></label>
+              <select name="specialite" required>
+                <option value="">— Sélectionner —</option>
+                <option>Chirurgie Dentaire Générale</option>
+                <option>Orthodontie</option>
+                <option>Parodontologie</option>
+                <option>Implantologie</option>
+                <option>Chirurgie Buccale & Maxillo-faciale</option>
+                <option>Endodontie</option>
+                <option>Pédodontie</option>
+                <option>Prothèse Dentaire</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Établissement d'exercice</label>
+              <input type="text" name="etablissement" placeholder="Nom du cabinet / hôpital" />
+            </div>
+            <div class="form-group">
+              <label>Années d'expérience</label>
+              <select name="experience">
+                <option value="">— Sélectionner —</option>
+                <option>Moins de 1 an</option>
+                <option>1 – 3 ans</option>
+                <option>3 – 10 ans</option>
+                <option>Plus de 10 ans</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Catégorie de membre souhaitée <span class="required">*</span></label>
+              <select name="categorie" required>
+                <option value="">— Sélectionner —</option>
+                <option>Jeune Diplômé (15 000 FCFA/an)</option>
+                <option>Membre Titulaire (30 000 FCFA/an)</option>
+                <option>Membre Associé (20 000 FCFA/an)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Centres d'intérêt particuliers</label>
+              <input type="text" name="interets" placeholder="Ex. : santé publique, formations, recherche…" />
+            </div>
+
+            <div class="form-section-title">📎 Documents joints</div>
+
+            <div class="form-group">
+              <label>Copie du diplôme (PDF/JPG) <span class="required">*</span></label>
+              <input type="file" name="diplome" accept=".pdf,.jpg,.jpeg,.png" required />
+            </div>
+            <div class="form-group">
+              <label>CV (optionnel)</label>
+              <input type="file" name="cv" accept=".pdf,.doc,.docx" />
+            </div>
+
+            <div class="form-notice">
+              🔒 <span>Vos données sont traitées conformément à la <strong>loi béninoise n°2009-09</strong> (modifiée 2017-20) sur la protection des données personnelles. Elles ne seront utilisées qu'à des fins de gestion de votre adhésion.</span>
+            </div>
+
+            <div class="form-group form-full" style="margin-top:8px;">
+              <label class="form-checkbox">
+                <input type="checkbox" name="statuts" required />
+                <span>J'ai lu et j'accepte les <a href="#" onclick="showPage('mentions')">statuts de l'ACDB</a> et les conditions générales d'adhésion. <span class="required">*</span></span>
+              </label>
+            </div>
+            <div class="form-group form-full">
+              <label class="form-checkbox">
+                <input type="checkbox" name="newsletter" />
+                <span>J'accepte de recevoir la newsletter et les communications de l'ACDB par email.</span>
+              </label>
+            </div>
+            <div class="form-group form-full">
+              <label class="form-checkbox">
+                <input type="checkbox" name="rgpd" required />
+                <span>J'accepte que mes données personnelles soient enregistrées et traitées par l'ACDB dans le cadre de la gestion de mon adhésion. <span class="required">*</span></span>
+              </label>
+            </div>
+
+            <button type="submit" class="btn-submit">✓ Envoyer ma demande d'adhésion</button>
+
+            <div class="success-msg" id="successMsg">
+              🎉 <strong>Merci pour votre demande !</strong><br/>
+              Vous recevrez un email de confirmation sous 48h. L'équipe de l'ACDB examinera votre dossier et vous contactera pour finaliser votre adhésion.
+            </div>
+
+          </div>
+        </form>
+      </div>
+
+      <!-- PAIEMENT -->
+      <div style="max-width:800px; margin:40px auto 0; background:var(--white); border-radius:20px; padding:32px; border:1px solid var(--border);">
+        <h3 style="font-family:'Playfair Display',serif; font-weight:700; font-size:1.2rem; color:var(--dark); margin-bottom:16px;">💳 Modalités de règlement de la cotisation</h3>
+        <p style="color:var(--text-muted); font-size:0.92rem; line-height:1.7; margin-bottom:12px;">Après validation de votre dossier, vous recevrez les instructions pour le paiement de votre cotisation :</p>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:10px;">
+          <li style="padding:12px 16px; background:var(--gray-light); border-radius:10px; color:var(--text); font-size:0.9rem;">📱 <strong>Mobile Money</strong> : MTN Mobile Money / Moov Money – numéro communiqué par email</li>
+          <li style="padding:12px 16px; background:var(--gray-light); border-radius:10px; color:var(--text); font-size:0.9rem;">🏦 <strong>Virement bancaire</strong> : Coordonnées transmises après validation de votre demande</li>
+          <li style="padding:12px 16px; background:var(--gray-light); border-radius:10px; color:var(--text); font-size:0.9rem;">🏢 <strong>En personne</strong> : Au siège de l'ACDB, 04 BP 1201, Cadjêhoun – Cotonou</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div><!-- /page adhesion -->
+
+
+<!-- ============================================================
+     PAGE : ACTUALITÉS
+     ============================================================ -->
+<div id="page-actualites" class="page">
+
+  <section style="background: linear-gradient(135deg, var(--dark), var(--gray-dark)); padding: 80px 5%; color: white;">
+    <div class="container">
+      <div class="section-tag" style="background:rgba(255,255,255,0.15); color:rgba(255,255,255,0.9);">Actualités</div>
+      <h1 style="font-family:'Playfair Display',serif; font-size:clamp(2rem,4vw,3rem); margin:16px 0 20px; line-height:1.2;">Actualités &<br/><span style="color:var(--yellow);">Événements</span></h1>
+      <p style="color:rgba(255,255,255,0.7); max-width:560px; font-size:1.05rem; line-height:1.7;">Restez informés de toutes les activités de l'ACDB : congrès, formations, communiqués et partenariats.</p>
+    </div>
+  </section>
+
+  <section style="padding:60px 5%;">
+    <div class="container">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="filterNews('tous', this)">Tous</button>
+        <button class="tab-btn" onclick="filterNews('congres', this)">Congrès</button>
+        <button class="tab-btn" onclick="filterNews('formation', this)">Formations</button>
+        <button class="tab-btn" onclick="filterNews('communique', this)">Communiqués</button>
+        <button class="tab-btn" onclick="filterNews('partenariat', this)">Partenariats</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <div class="news-card" data-cat="congres">
+          <div class="news-img" style="background:linear-gradient(135deg,#008751,#00A862);">
+            <div class="news-category">Congrès</div>🏥
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 15 Mars 2025</div>
+            <h3>12ème Congrès annuel de l'ACDB – Cotonou</h3>
+            <p>Le congrès annuel réunira chirurgiens-dentistes du Bénin et de la sous-région autour des dernières innovations en implantologie et prothèse sur implant. Inscription ouverte.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </div>
+
+        <div class="news-card" data-cat="formation">
+          <div class="news-img" style="background:linear-gradient(135deg,#FCD116,#E0A800);">
+            <div class="news-category">Formation</div>🎓
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 5 Février 2025</div>
+            <h3>Atelier de chirurgie buccale – CNHU Hubert Maga</h3>
+            <p>Séance pratique de chirurgie buccale avancée animée par le Dr Alabi Kokou en partenariat avec le Centre National Hospitalier.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </div>
+
+        <div class="news-card" data-cat="communique">
+          <div class="news-img" style="background:linear-gradient(135deg,#E8112D,#B50D24);">
+            <div class="news-category">Communiqué</div>📢
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 20 Janvier 2025</div>
+            <h3>Nouvelles dispositions sur les tarifs des actes dentaires</h3>
+            <p>L'ACDB publie ses recommandations suite aux nouvelles directives du Ministère de la Santé concernant la grille tarifaire 2025.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </div>
+
+        <div class="news-card" data-cat="partenariat">
+          <div class="news-img" style="background:linear-gradient(135deg,#3D5C40,#006B40);">
+            <div class="news-category">Partenariat</div>🌍
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 10 Décembre 2024</div>
+            <h3>Accord de coopération avec l'Association Dentaire du Togo</h3>
+            <p>L'ACDB et l'ADT signent un accord de coopération visant à promouvoir les échanges de bonnes pratiques entre les deux pays.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </div>
+
+        <div class="news-card" data-cat="formation">
+          <div class="news-img" style="background:linear-gradient(135deg,#1E2E20,#3D5C40);">
+            <div class="news-category">Formation</div>💻
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 3 Novembre 2024</div>
+            <h3>Webinaire : Prise en charge des urgences bucco-dentaires</h3>
+            <p>Webinaire en ligne gratuit pour les membres ACDB sur la gestion des urgences et situations hémorragiques en cabinet.</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </div>
+
+        <div class="news-card" data-cat="communique">
+          <div class="news-img" style="background:linear-gradient(135deg,#0A2E15,#008751);">
+            <div class="news-category">Communiqué</div>📋
+          </div>
+          <div class="news-body">
+            <div class="news-date">📅 1er Octobre 2024</div>
+            <h3>Résultats des élections du Bureau Exécutif 2024</h3>
+            <p>L'ACDB annonce les résultats de l'élection du nouveau bureau exécutif pour le mandat 2024-2026. Félicitations aux élus !</p>
+            <a href="#" class="news-link">Lire la suite →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- /page actualites -->
+
+
+<!-- ============================================================
+     PAGE : RESSOURCES
+     ============================================================ -->
+<div id="page-ressources" class="page">
+
+  <section style="background:linear-gradient(135deg,var(--dark),var(--gray-dark)); padding:80px 5%; color:white;">
+    <div class="container">
+      <div class="section-tag" style="background:rgba(255,255,255,0.15); color:rgba(255,255,255,0.9);">Documentation</div>
+      <h1 style="font-family:'Playfair Display',serif; font-size:clamp(2rem,4vw,3rem); margin:16px 0 20px; line-height:1.2;">Ressources &<br/><span style="color:var(--yellow);">Documentation</span></h1>
+      <p style="color:rgba(255,255,255,0.7); max-width:560px; font-size:1.05rem; line-height:1.7;">Articles scientifiques, textes de loi, formulaires et bulletins de l'ACDB disponibles en téléchargement.</p>
+    </div>
+  </section>
+
+  <section style="padding:60px 5%;">
+    <div class="container">
+      <div class="tabs">
+        <button class="tab-btn active" onclick="filterRes('tous', this)">Tous</button>
+        <button class="tab-btn" onclick="filterRes('loi', this)">Textes de loi</button>
+        <button class="tab-btn" onclick="filterRes('bulletin', this)">Bulletins</button>
+        <button class="tab-btn" onclick="filterRes('formulaire', this)">Formulaires</button>
+        <button class="tab-btn" onclick="filterRes('recommandation', this)">Recommandations</button>
+      </div>
+
+      <div style="display:flex; flex-direction:column; gap:12px;" id="resGrid">
+
+        <div data-cat="loi" style="display:flex; align-items:center; gap:20px; padding:20px 24px; background:var(--white); border:1px solid var(--border); border-radius:14px; transition:all 0.2s;" onmouseover="this.style.boxShadow='var(--shadow)'" onmouseout="this.style.boxShadow='none'">
+          <div style="font-size:28px; min-width:40px;">📜</div>
+          <div style="flex:1;">
+            <div style="font-weight:700; color:var(--dark); margin-bottom:4px;">Loi n°2009-09 – Protection des données personnelles au Bénin</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">PDF · 245 Ko · Mise à jour 2017</div>
+          </div>
+          <span style="background:rgba(0,135,81,0.1); color:var(--green); font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:20px; text-transform:uppercase; letter-spacing:0.06em;">Loi</span>
+          <a href="#" style="background:var(--green); color:white; padding:9px 18px; border-radius:20px; text-decoration:none; font-size:0.85rem; font-weight:600; white-space:nowrap;">⬇ Télécharger</a>
+        </div>
+
+        <div data-cat="loi" style="display:flex; align-items:center; gap:20px; padding:20px 24px; background:var(--white); border:1px solid var(--border); border-radius:14px; transition:all 0.2s;" onmouseover="this.style.boxShadow='var(--shadow)'" onmouseout="this.style.boxShadow='none'">
+          <div style="font-size:28px; min-width:40px;">📜</div>
+          <div style="flex:1;">
+            <div style="font-weight:700; color:var(--dark); margin-bottom:4px;">Décret portant organisation de l'exercice de la médecine dentaire au Bénin</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">PDF · 180 Ko</div>
+          </div>
+          <span style="background:rgba(0,135,81,0.1); color:var(--green); font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:20px; text-transform:uppercase; letter-spacing:0.06em;">Loi</span>
+          <a href="#" style="background:var(--green); color:white; padding:9px 18px; border-radius:20px; text-decoration:none; font-size:0.85rem; font-weight:600; white-space:nowrap;">⬇ Télécharger</a>
+        </div>
+
+        <div data-cat="bulletin" style="display:flex; align-items:center; gap:20px; padding:20px 24px; background:var(--white); border:1px solid var(--border); border-radius:14px; transition:all 0.2s;" onmouseover="this.style.boxShadow='var(--shadow)'" onmouseout="this.style.boxShadow='none'">
+          <div style="font-size:28px; min-width:40px;">📰</div>
+          <div style="flex:1;">
+            <div style="font-weight:700; color:var(--dark); margin-bottom:4px;">Bulletin de l'ACDB – N°12 (2024)</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">PDF · 3,2 Mo · Décembre 2024</div>
+          </div>
+          <span style="background:rgba(252,209,22,0.2); color:#A07A00; font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:20px; text-transform:uppercase; letter-spacing:0.06em;">Bulletin</span>
+          <a href="#" style="background:var(--green); color:white; padding:9px 18px; border-radius:20px; text-decoration:none; font-size:0.85rem; font-weight:600; white-space:nowrap;">⬇ Télécharger</a>
+        </div>
+
+        <div data-cat="bulletin" style="display:flex; align-items:center; gap:20px; padding:20px 24px; background:var(--white); border:1px solid var(--border); border-radius:14px; transition:all 0.2s;" onmouseover="this.style.boxShadow='var(--shadow)'" onmouseout="this.style.boxShadow='none'">
+          <div style="font-size:28px; min-width:40px;">📰</div>
+          <div style="flex:1;">
+            <div style="font-weight:700; color:var(--dark); margin-bottom:4px;">Bulletin de l'ACDB – N°11 (2023)</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">PDF · 2,8 Mo · Décembre 2023</div>
+          </div>
+          <span style="background:rgba(252,209,22,0.2); color:#A07A00; font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:20px; text-transform:uppercase; letter-spacing:0.06em;">Bulletin</span>
+          <a href="#" style="background:var(--green); color:white; padding:9px 18px; border-radius:20px; text-decoration:none; font-size:0.85rem; font-weight:600; white-space:nowrap;">⬇ Télécharger</a>
+        </div>
+
+        <div data-cat="formulaire" style="display:flex; align-items:center; gap:20px; padding:20px 24px; background:var(--white); border:1px solid var(--border); border-radius:14px; transition:all 0.2s;" onmouseover="this.style.boxShadow='var(--shadow)'" onmouseout="this.style.boxShadow='none'">
+          <div style="font-size:28px; min-width:40px;">📋</div>
+          <div style="flex:1;">
+            <div style="font-weight:700; color:var(--dark); margin-bottom:4px;">Formulaire de demande de carte professionnelle</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">PDF · 85 Ko</div>
+          </div>
+          <span style="background:rgba(232,17,45,0.1); color:var(--red); font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:20px; text-transform:uppercase; letter-spacing:0.06em;">Formulaire</span>
+          <a href="#" style="background:var(--green); color:white; padding:9px 18px; border-radius:20px; text-decoration:none; font-size:0.85rem; font-weight:600; white-space:nowrap;">⬇ Télécharger</a>
+        </div>
+
+        <div data-cat="recommandation" style="display:flex; align-items:center; gap:20px; padding:20px 24px; background:var(--white); border:1px solid var(--border); border-radius:14px; transition:all 0.2s;" onmouseover="this.style.boxShadow='var(--shadow)'" onmouseout="this.style.boxShadow='none'">
+          <div style="font-size:28px; min-width:40px;">🔬</div>
+          <div style="flex:1;">
+            <div style="font-weight:700; color:var(--dark); margin-bottom:4px;">Recommandations ACDB sur les précautions anti-infectieuses en cabinet dentaire</div>
+            <div style="font-size:0.82rem; color:var(--text-muted);">PDF · 1,1 Mo · Mis à jour 2024</div>
+          </div>
+          <span style="background:rgba(61,92,64,0.1); color:var(--gray-mid); font-size:0.75rem; font-weight:700; padding:4px 12px; border-radius:20px; text-transform:uppercase; letter-spacing:0.06em;">Recommandation</span>
+          <a href="#" style="background:var(--green); color:white; padding:9px 18px; border-radius:20px; text-decoration:none; font-size:0.85rem; font-weight:600; white-space:nowrap;">⬇ Télécharger</a>
+        </div>
+
+      </div>
+
+      <div style="background:rgba(0,135,81,0.07); border:1px solid rgba(0,135,81,0.2); border-radius:14px; padding:20px 24px; margin-top:32px; font-size:0.9rem; color:var(--text-muted);">
+        🔒 Certains documents sont réservés aux membres à jour de cotisation. <a href="#" onclick="showPage('adhesion')" style="color:var(--green); font-weight:600;">Adhérez à l'ACDB</a> pour accéder à l'intégralité de la documentation.
+      </div>
+    </div>
+  </section>
+</div><!-- /page ressources -->
+
+
+<!-- ============================================================
+     PAGE : CONTACT
+     ============================================================ -->
+<div id="page-contact" class="page">
+
+  <section style="background:linear-gradient(135deg,var(--dark),var(--gray-dark)); padding:80px 5%; color:white;">
+    <div class="container">
+      <div class="section-tag" style="background:rgba(255,255,255,0.15); color:rgba(255,255,255,0.9);">Nous contacter</div>
+      <h1 style="font-family:'Playfair Display',serif; font-size:clamp(2rem,4vw,3rem); margin:16px 0 20px; line-height:1.2;">Contact &<br/><span style="color:var(--yellow);">Mentions légales</span></h1>
+    </div>
+  </section>
+
+  <section style="padding:80px 5%;">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- INFO -->
+        <div>
+          <div class="contact-info">
+            <h2>Contactez-nous</h2>
+            <p>Notre équipe vous répondra sous 48 heures ouvrables.</p>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📍</div>
+            <div class="contact-item-text">
+              <strong>Adresse du siège</strong>
+              <span>04 BP 1201, Cadjêhoun – Cotonou, Bénin</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">📞</div>
+            <div class="contact-item-text">
+              <strong>Téléphone</strong>
+              <span>+229 2133 2105</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">✉️</div>
+            <div class="contact-item-text">
+              <strong>Email</strong>
+              <span>contact@acdb-benin.bj</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-item-icon">🕐</div>
+            <div class="contact-item-text">
+              <strong>Heures d'ouverture</strong>
+              <span>Lundi – Vendredi : 8h00 – 17h00</span>
+            </div>
+          </div>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook">📘</a>
+            <a href="#" class="social-link" title="LinkedIn">💼</a>
+            <a href="#" class="social-link" title="WhatsApp">💬</a>
+          </div>
+
+          <!-- MENTIONS LÉGALES -->
+          <div style="margin-top:48px; padding:28px; background:var(--gray-light); border-radius:16px;">
+            <h3 style="font-family:'Playfair Display',serif; font-weight:700; color:var(--dark); margin-bottom:16px; font-size:1.15rem;">Mentions légales</h3>
+            <div style="font-size:0.86rem; color:var(--text-muted); line-height:1.8;">
+              <p><strong style="color:var(--dark);">Éditeur :</strong> Association des Chirurgiens-Dentistes du Bénin (ACDB)</p>
+              <p><strong style="color:var(--dark);">Siège social :</strong> 04 BP 1201, Cadjêhoun – Cotonou, République du Bénin</p>
+              <p><strong style="color:var(--dark);">Tél. :</strong> +229 2133 2105</p>
+              <p><strong style="color:var(--dark);">Directeur de la publication :</strong> Dr. Dossou Akossou (Président de l'ACDB)</p>
+              <p style="margin-top:12px;"><strong style="color:var(--dark);">Hébergeur :</strong> [Nom de l'hébergeur] – [Adresse de l'hébergeur]</p>
+              <p style="margin-top:12px;"><strong style="color:var(--dark);">Protection des données :</strong> Conformément à la loi béninoise n°2009-09 modifiée par la loi n°2017-20 sur la protection des données personnelles. Toute demande d'accès, rectification ou suppression : <a href="mailto:contact@acdb-benin.bj" style="color:var(--green);">contact@acdb-benin.bj</a></p>
+            </div>
+          </div>
+        </div>
+
+        <!-- FORM -->
+        <div class="contact-form">
+          <h3 style="font-family:'Playfair Display',serif; font-weight:700; color:var(--dark); margin-bottom:24px; font-size:1.4rem;">Envoyez-nous un message</h3>
+          <form id="contactForm" novalidate style="display:flex; flex-direction:column; gap:16px;">
+            <div class="form-group">
+              <label>Nom complet <span class="required">*</span></label>
+              <input type="text" name="nom" placeholder="Dr. Votre nom" required />
+            </div>
+            <div class="form-group">
+              <label>Email <span class="required">*</span></label>
+              <input type="email" name="email" placeholder="email@exemple.com" required />
+            </div>
+            <div class="form-group">
+              <label>Objet</label>
+              <select name="objet">
+                <option>— Sélectionner —</option>
+                <option>Renseignements sur l'adhésion</option>
+                <option>Question sur une formation</option>
+                <option>Signalement ou litige</option>
+                <option>Partenariat</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message <span class="required">*</span></label>
+              <textarea name="message" rows="5" placeholder="Votre message…" required></textarea>
+            </div>
+            <div class="form-notice" style="font-size:0.82rem; margin:0;">
+              🔒 <span>Données traitées conformément à la loi béninoise n°2009-09 sur la protection des données.</span>
+            </div>
+            <button type="submit" onclick="submitContact(event)" style="background:var(--green); color:white; border:none; padding:14px 32px; border-radius:30px; font-weight:700; font-size:1rem; cursor:pointer; font-family:'DM Sans',sans-serif; transition:all 0.25s;" onmouseover="this.style.background='#006B40'" onmouseout="this.style.background='var(--green)'">✓ Envoyer le message</button>
+            <div id="contactSuccess" style="display:none; background:rgba(0,135,81,0.1); border:2px solid var(--green); border-radius:12px; padding:16px; text-align:center; color:var(--green); font-weight:600;">
+              ✅ Message envoyé avec succès ! Nous vous répondrons sous 48h.
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</div><!-- /page contact -->
+
+
+<!-- FOOTER (shared across all pages, rendered via JS) -->
+<footer id="mainFooter">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <a class="nav-logo" href="#" onclick="showPage('accueil')" style="text-decoration:none;">
+          <div class="nav-logo-icon" style="background:none; width:44px; height:44px; padding:0;">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="44" height="44">
+              <ellipse cx="100" cy="118" rx="96" ry="98" fill="none" stroke="#888" stroke-width="2"/>
+              <ellipse cx="100" cy="118" rx="90" ry="92" fill="white"/>
+              <path d="M 72,42 C 65,44 58,50 55,58 C 52,66 53,75 54,82 C 55,90 56,96 55,104 C 54,112 52,118 53,126 C 54,134 57,140 60,146 C 63,152 66,156 68,162 C 70,168 70,174 72,178 C 74,182 77,184 78,186 L 85,186 C 83,182 82,178 82,174 C 82,170 84,166 85,162 C 86,158 86,154 86,150 L 86,42 Z" fill="#008751"/>
+              <path d="M 86,42 L 86,98 L 130,98 L 130,78 C 130,68 128,58 124,52 C 120,46 114,42 108,42 Z" fill="#FCD116"/>
+              <path d="M 86,98 L 86,150 C 86,154 86,158 85,162 C 84,166 82,170 82,174 C 82,178 83,182 85,186 L 90,186 C 92,182 94,178 95,174 C 96,170 96,166 97,162 C 99,156 103,150 108,146 C 113,142 118,138 122,132 C 126,126 128,118 129,110 C 130,104 130,98 130,98 Z" fill="#E8112D"/>
+              <g transform="translate(100, 118)">
+                <path d="M 0,-38 C -8,-38 -14,-32 -16,-24 C -18,-16 -16,-8 -14,-2 C -12,4 -10,10 -10,16 C -10,22 -11,28 -11,32 C -11,36 -10,38 -8,38 C -6,38 -4,36 -3,32 C -2,28 -2,22 0,18 C 2,22 2,28 3,32 C 4,36 6,38 8,38 C 10,38 11,36 11,32 C 11,28 10,22 10,16 C 10,10 12,4 14,-2 C 16,-8 18,-16 16,-24 C 14,-32 8,-38 0,-38 Z" fill="white" stroke="#ccc" stroke-width="1"/>
+                <line x1="0" y1="-28" x2="0" y2="20" stroke="#008751" stroke-width="2.5" stroke-linecap="round"/>
+                <path d="M 0,-22 C -8,-18 -8,-10 0,-6 C 8,-2 8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+                <path d="M 0,-22 C 8,-18 8,-10 0,-6 C -8,-2 -8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+              </g>
+              <path id="topArcFtr" d="M 14,118 A 86,86 0 0,1 186,118" fill="none"/>
+              <text font-family="Arial,sans-serif" font-size="9.5" font-weight="bold" fill="#1a1a1a" letter-spacing="2.2">
+                <textPath href="#topArcFtr" startOffset="4%">ASSOCIATION DES CHIRURGIENS DENTISTES DU BÉNIN</textPath>
+              </text>
+              <text x="100" y="206" font-family="Arial Black,sans-serif" font-size="13" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="3">A.C.D.B.</text>
+              <line x1="55" y1="210" x2="145" y2="210" stroke="#008751" stroke-width="1.5"/>
+            </svg>
+          </div>
+          <div class="nav-logo-text">
+            <span>ACDB</span>
+            <span style="color:rgba(255,255,255,0.4);">Chirurgiens-Dentistes du Bénin</span>
+          </div>
+        </a>
+        <p>L'association professionnelle représentant les chirurgiens-dentistes de la République du Bénin depuis 1985.</p>
+      </div>
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#" onclick="showPage('accueil')">Accueil</a></li>
+          <li><a href="#" onclick="showPage('apropos')">À propos</a></li>
+          <li><a href="#" onclick="showPage('adhesion')">Adhésion</a></li>
+          <li><a href="#" onclick="showPage('actualites')">Actualités</a></li>
+          <li><a href="#" onclick="showPage('ressources')">Ressources</a></li>
+          <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul class="footer-links">
+          <li><a href="#">📍 04 BP 1201, Cadjêhoun – Cotonou</a></li>
+          <li><a href="tel:+22921332105">📞 +229 2133 2105</a></li>
+          <li><a href="mailto:contact@acdb-benin.bj">✉️ contact@acdb-benin.bj</a></li>
+        </ul>
+        <div style="margin-top:16px;">
+          <h4>Suivez-nous</h4>
+          <div class="social-links">
+            <a href="#" class="social-link" title="Facebook">📘</a>
+            <a href="#" class="social-link" title="LinkedIn">💼</a>
+            <a href="#" class="social-link" title="WhatsApp">💬</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 Association des Chirurgiens-Dentistes du Bénin (ACDB). Tous droits réservés.</span>
+      <div style="display:flex; gap:20px;">
+        <a href="#" onclick="showPage('contact')">Mentions légales</a>
+        <a href="#" onclick="showPage('contact')">Politique de confidentialité</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="flag-stripe"></div>
+
+<script src="script.js"></script>
+</body>
+</html>

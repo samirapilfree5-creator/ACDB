@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 240" width="200" height="240">
+  <defs>
+    <!-- Outer ring gradient -->
+    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1a1a"/>
+      <stop offset="100%" style="stop-color:#333"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer border circle -->
+  <ellipse cx="100" cy="118" rx="96" ry="98" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+  <ellipse cx="100" cy="118" rx="92" ry="94" fill="none" stroke="#2a2a2a" stroke-width="1.5"/>
+
+  <!-- White background inside -->
+  <ellipse cx="100" cy="118" rx="90" ry="92" fill="white"/>
+
+  <!-- ===== BENIN MAP SHAPE ===== -->
+  <!-- Simplified shape of Benin in the 3 flag colors -->
+  <!-- Green left portion -->
+  <path d="
+    M 72,42
+    C 65,44 58,50 55,58
+    C 52,66 53,75 54,82
+    C 55,90 56,96 55,104
+    C 54,112 52,118 53,126
+    C 54,134 57,140 60,146
+    C 63,152 66,156 68,162
+    C 70,168 70,174 72,178
+    C 74,182 77,184 78,186
+    L 85,186
+    C 83,182 82,178 82,174
+    C 82,170 84,166 85,162
+    C 86,158 86,154 86,150
+    L 86,42
+    Z
+  " fill="#008751"/>
+
+  <!-- Yellow middle-upper portion -->
+  <path d="
+    M 86,42
+    L 86,98
+    L 130,98
+    L 130,78
+    C 130,68 128,58 124,52
+    C 120,46 114,42 108,42
+    Z
+  " fill="#FCD116"/>
+
+  <!-- Red right portion -->
+  <path d="
+    M 86,98
+    L 86,150
+    C 86,154 86,158 85,162
+    C 84,166 82,170 82,174
+    C 82,178 83,182 85,186
+    L 90,186
+    C 92,182 94,178 95,174
+    C 96,170 96,166 97,162
+    C 99,156 103,150 108,146
+    C 113,142 118,138 122,132
+    C 126,126 128,118 129,110
+    C 130,104 130,98 130,98
+    Z
+  " fill="#E8112D"/>
+
+  <!-- ===== TOOTH (white with outline) ===== -->
+  <g transform="translate(100, 118)">
+    <!-- Tooth shape -->
+    <path d="
+      M 0,-38
+      C -8,-38 -14,-32 -16,-24
+      C -18,-16 -16,-8 -14,-2
+      C -12,4 -10,10 -10,16
+      C -10,22 -11,28 -11,32
+      C -11,36 -10,38 -8,38
+      C -6,38 -4,36 -3,32
+      C -2,28 -2,22 0,18
+      C 2,22 2,28 3,32
+      C 4,36 6,38 8,38
+      C 10,38 11,36 11,32
+      C 11,28 10,22 10,16
+      C 10,10 12,4 14,-2
+      C 16,-8 18,-16 16,-24
+      C 14,-32 8,-38 0,-38
+      Z
+    " fill="white" stroke="#ccc" stroke-width="1"/>
+
+    <!-- Caduceus / medical snake symbol in center of tooth -->
+    <!-- Staff -->
+    <line x1="0" y1="-28" x2="0" y2="20" stroke="#008751" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Left snake curve top -->
+    <path d="M 0,-22 C -8,-18 -8,-10 0,-6 C 8,-2 8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+    <!-- Right snake curve -->
+    <path d="M 0,-22 C 8,-18 8,-10 0,-6 C -8,-2 -8,6 0,10" fill="none" stroke="#E8112D" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Wings at top -->
+    <path d="M 0,-26 C -6,-30 -12,-28 -10,-24" fill="none" stroke="#008751" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M 0,-26 C 6,-30 12,-28 10,-24" fill="none" stroke="#008751" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+
+  <!-- ===== CIRCULAR TEXT ===== -->
+  <path id="topArc" d="M 14,118 A 86,86 0 0,1 186,118" fill="none"/>
+  <path id="botArc" d="M 18,130 A 84,84 0 0,0 182,130" fill="none"/>
+
+  <text font-family="Arial, sans-serif" font-size="9.5" font-weight="bold" fill="#1a1a1a" letter-spacing="2.2">
+    <textPath href="#topArc" startOffset="4%">ASSOCIATION DES CHIRURGIENS DENTISTES DU BÉNIN</textPath>
+  </text>
+
+  <!-- ===== A.C.D.B. text at bottom ===== -->
+  <text x="100" y="206" font-family="Arial Black, sans-serif" font-size="13" font-weight="900" fill="#1a1a1a" text-anchor="middle" letter-spacing="3">A.C.D.B.</text>
+
+  <!-- Bottom decorative line -->
+  <line x1="55" y1="210" x2="145" y2="210" stroke="#008751" stroke-width="1.5"/>
+
+  <!-- Small dots decoration -->
+  <circle cx="52" cy="210" r="2.5" fill="#E8112D"/>
+  <circle cx="148" cy="210" r="2.5" fill="#008751"/>
+</svg>
